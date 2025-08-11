@@ -6,5 +6,6 @@ matplotlib
 scikit-learn
 python-dotenv
 google-generativeai
-tensorflowtensorflow==2.15.0
+tensorflow==2.15.0
 plotly
+
